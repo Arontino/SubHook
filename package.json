@@ -1,0 +1,18 @@
+{
+  "name": "subhook",
+  "version": "1.0.0",
+  "author": "Беломестных Александр Сергеевич",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "start": "node scripts/start.cjs",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm test -w backend",
+    "db:init": "npm run db:init -w backend",
+    "dev:api": "npm run dev -w backend",
+    "dev:web": "npm run dev -w frontend"
+  }
+}

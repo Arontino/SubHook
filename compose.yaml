@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: subhook
+      POSTGRES_USER: subhook
+      POSTGRES_PASSWORD: subhook_dev
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - subhook_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U subhook -d subhook"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  subhook_data:

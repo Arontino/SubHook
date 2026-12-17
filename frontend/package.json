@@ -1,0 +1,25 @@
+{
+  "name": "subhook-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "lint": "oxlint --deny-warnings src"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@vitejs/plugin-vue": "6.1.1",
+    "oxlint": "1.97.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.2",
+    "vue-tsc": "3.4.1"
+  }
+}
